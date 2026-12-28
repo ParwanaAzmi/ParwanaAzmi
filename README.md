@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=200&section=header&text=Parwana%20Azmi&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineering%20%26%20Analytics&descAlignY=58&descSize=20" alt="banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=200&section=header&text=Parwana%20Azmi&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineering%20and%20Analytics&descAlignY=58&descSize=20" alt="banner" width="100%"/>
 
 <a href="https://github.com/ParwanaAzmi">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+scalable+data+pipelines+%F0%9F%9A%80;Python+%7C+SQL+%7C+PySpark+%7C+Airflow;Turning+raw+data+into+insights+%F0%9F%93%8A" alt="typing" />
