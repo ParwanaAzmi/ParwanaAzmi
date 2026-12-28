@@ -55,10 +55,19 @@ I'm a final-year **Computer Science (Data Science)** student who enjoys turning 
 ## 📊 GitHub stats
 
 <div align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=ParwanaAzmi&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ParwanaAzmi&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=ParwanaAzmi&theme=radical&hide_border=true" alt="GitHub streak" />
+
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ParwanaAzmi&bg_color=0d1117&color=36bcf7&line=36bcf7&point=ffffff&area=true&area_color=1f6feb&hide_border=true&radius=12" alt="Activity Graph" />
+
+<br/><br/>
+
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=ParwanaAzmi&show_icons=true&rank_icon=github&bg_color=0d1117&title_color=36bcf7&icon_color=36bcf7&text_color=c9d1d9&ring_color=36bcf7&border_color=30363d&border_radius=12&include_all_commits=true" alt="GitHub stats" />
+&nbsp;&nbsp;
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ParwanaAzmi&layout=donut&langs_count=6&bg_color=0d1117&title_color=36bcf7&text_color=c9d1d9&border_color=30363d&border_radius=12" alt="Top languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=ParwanaAzmi&background=0d1117&border=30363d&stroke=30363d&ring=36bcf7&fire=36bcf7&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=36bcf7&sideLabels=8b949e&dates=8b949e&border_radius=12" alt="GitHub streak" />
+
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=100&section=footer" alt="footer banner" width="100%"/>
