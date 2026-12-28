@@ -18,11 +18,12 @@
 
 ## 👩‍💻 About me
 
+I'm a final-year **Computer Science (Data Science)** student who enjoys turning raw data into something useful — building reliable ETL pipelines, cleaning messy datasets and finding the story in the numbers.
+
 ```sql
 SELECT focus, core_stack, availability
 FROM parwana_azmi
 WHERE interest = 'turning messy data into reliable decisions';
--- 'Data Engineering & Analytics' | 'Python, SQL, PySpark, Airflow' | 'Open to internships & roles'
 ```
 
 ★ **Pipeline craft:** Taking messy APIs and raw CSVs and shipping clean, scheduled, query-ready tables with Python, Airflow, PySpark & Docker<br/>
