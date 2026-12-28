@@ -34,7 +34,7 @@ WHERE interest = 'turning messy data into reliable decisions';
 ## 🛠️ Tech stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,docker,aws,azure,html,css,git,github,vscode" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,docker,aws,azure,git,github" alt="Tech stack icons" />
   <br/><br/>
   <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark"/>
   <img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/>
