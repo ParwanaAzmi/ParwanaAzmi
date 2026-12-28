@@ -1,92 +1,69 @@
-## Hi there 👋
 <div align="center">
 
-[![Typing headline](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Parwana+Azmi+%F0%9F%91%8B;Aspiring+Data+Engineer;Data+Analytics+Enthusiast;Python+%7C+SQL+%7C+PySpark)](https://git.io/typing-svg)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=200&section=header&text=Parwana%20Azmi&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineering%20%26%20Analytics&descAlignY=58&descSize=20" alt="banner" width="100%"/>
 
-![Profile views](https://komarev.com/ghpvc/?username=ParwanaAzmi&color=blue)
-![Followers](https://img.shields.io/github/followers/ParwanaAzmi?style=flat)
+<a href="https://github.com/ParwanaAzmi">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+scalable+data+pipelines+%F0%9F%9A%80;Python+%7C+SQL+%7C+PySpark+%7C+Airflow;Turning+raw+data+into+insights+%F0%9F%93%8A" alt="typing" />
+</a>
+
+<br/>
+
+<a href="https://linkedin.com/in/parwana-azmi-shaik-589462359"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:parwanaazmishaik@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+<img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Roles-brightgreen?style=for-the-badge" alt="Open to internships and entry-level roles"/>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=ParwanaAzmi&color=36BCF7&style=for-the-badge" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/ParwanaAzmi?style=for-the-badge&color=0A66C2" alt="Followers"/>
 
 </div>
 
-**Computer Science (Data Science) student | Data Engineering & Data Analytics**
-📍 Hyderabad, India
+---
 
-I'm a final-year B.Tech student who likes turning raw data into something useful: building pipelines, cleaning messy datasets and finding the story in the numbers.
+## 👩‍💻 About me
 
-🔎 **Open to data engineering and data analyst internships or entry-level roles.**
+I'm a final-year **Computer Science (Data Science)** student based in **Hyderabad, India** who enjoys turning raw data into something useful — building reliable ETL pipelines, cleaning messy datasets, and finding the story in the numbers.
 
-## 🛠 Tech Stack
+- 🔭 Building: End-to-end **ETL & cloud data pipelines** with Python, Airflow, PySpark & Docker
+- 🌱 Learning: Cloud data engineering on **AWS & Azure** and modern analytics workflows
+- 💬 Ask me about: Python, SQL, PostgreSQL, MySQL, PySpark & Data Analytics
+- 🔎 Currently open to **Data Engineering** and **Data Analyst** internships or entry-level roles
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?logo=apachespark&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?logo=apacheairflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
-
-**Also:** SQL · AWS · Azure · Matplotlib · Seaborn · EDA · Feature Engineering · HTML · CSS
-
-## 🚀 Featured Projects
-
-### 🏏 Cricket Data ETL Pipeline
-`Python` `SQL` `PostgreSQL` `Airflow` `Docker`
-
-```mermaid
-flowchart LR
-    A[Cricket API] --> B[Clean with Python] --> C[(PostgreSQL)]
-    D[Airflow: hourly] -.-> B
-```
-
-### ☁️ Cloud Data Pipeline
-`PySpark` `SQL` `Docker` `AWS` `Azure`
-
-Cleans, validates and deduplicates raw sales data, then stores it as Parquet for SQL analysis. Tested locally with Docker, with deployment workflows designed for AWS and Azure.
-
-### 📊 Sales Performance Dashboard
-`Excel` `SQL`
-
-Analyzed 50,000+ retail records and built an interactive dashboard tracking revenue, profit margins, top products, regions and month-over-month trends.
-
-## 📈 GitHub Stats
+## 🛠️ Tech stack
 
 <div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ParwanaAzmi&show_icons=true&theme=tokyonight)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ParwanaAzmi&layout=compact&theme=tokyonight)
-![GitHub streak](https://streak-stats.demolab.com?user=ParwanaAzmi&theme=tokyonight)
-
+  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,docker,aws,azure,html,css,git,github,vscode" alt="Tech stack icons" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark"/>
+  <img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
 </div>
+
+## 🚀 Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🏏 [Cricket Data ETL Pipeline](https://github.com/ParwanaAzmi/cricket-etl-pipeline) | Loads live cricket data into PostgreSQL on an hourly schedule using Python, Airflow & Docker | `Python` `SQL` `PostgreSQL` `Airflow` `Docker` |
+| ☁️ [Cloud Data Pipeline](https://github.com/ParwanaAzmi/cloud-data-pipeline) | Cleans, validates & deduplicates raw sales data into Parquet with AWS (S3, Glue, Redshift) and Azure workflows | `PySpark` `SQL` `Docker` `AWS` `Azure` |
+| 📊 [Sales Performance Dashboard](https://github.com/ParwanaAzmi/sales-performance-dashboard) | Analyzes 51,700+ retail orders with interactive PivotTables, slicers, revenue, margins & MoM trends | `Excel` `MySQL` `SQL` |
+| 📉 [Customer Churn Analysis](https://github.com/ParwanaAzmi/customer-churn-analysis) | Dockerized telecom churn analysis with MySQL 8.4, statistical testing (Welch's t-test, chi-square) & 6 visuals | `Python` `MySQL` `Docker` `EDA` |
 
 ## 📜 Certifications
 
-<details>
-<summary>Click to view</summary>
+- 🐍 **Programming Essentials in Python** — Cisco Networking Academy
+- ☁️ **AWS Solutions Architecture Job Simulation** — Forage *(Jul 2025)*
+- 🤖 **GenAI Powered Data Analytics Job Simulation** — Tata Group via Forage *(Jul 2025)*
+- 📈 **Data Analytics Job Simulation** — Deloitte via Forage *(Jun 2025)*
 
-- Programming Essentials in Python, Cisco Networking Academy
-- AWS Solutions Architecture Job Simulation, Forage (Jul 2025)
-- GenAI Powered Data Analytics Job Simulation, Tata Group via Forage (Jul 2025)
-- Data Analytics Job Simulation, Deloitte via Forage (Jun 2025)
+## 📊 GitHub stats
 
-</details>
+<div align="center">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=ParwanaAzmi&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ParwanaAzmi&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=ParwanaAzmi&theme=radical&hide_border=true" alt="GitHub streak" />
+</div>
 
-## 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://linkedin.com/in/parwana-azmi-shaik-589462359)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:parwanaazmishaik@gmail.com)
-
-<!--
-**ParwanaAzmi/ParwanaAzmi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=100&section=footer" alt="footer banner" width="100%"/>
