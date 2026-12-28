@@ -12,18 +12,13 @@
 <a href="mailto:parwanaazmishaik@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Roles-brightgreen?style=for-the-badge" alt="Open to internships and entry-level roles"/>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=ParwanaAzmi&color=36BCF7&style=for-the-badge" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/ParwanaAzmi?style=for-the-badge&color=0A66C2" alt="Followers"/>
-
 </div>
 
 ---
 
 ## 👩‍💻 About me
 
-I'm a final-year **Computer Science (Data Science)** student based in **Hyderabad, India** who enjoys turning raw data into something useful — building reliable ETL pipelines, cleaning messy datasets, and finding the story in the numbers.
+I'm a final-year **Computer Science (Data Science)** student who enjoys turning raw data into something useful — building reliable ETL pipelines, cleaning messy datasets, and finding the story in the numbers.
 
 - 🔭 Building: End-to-end **ETL & cloud data pipelines** with Python, Airflow, PySpark & Docker
 - 🌱 Learning: Cloud data engineering on **AWS & Azure** and modern analytics workflows
