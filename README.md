@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=200&section=header&text=Parwana%20Azmi&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineering%20and%20Analytics&descAlignY=58&descSize=20" alt="banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0d1117,55:9a3412,100:f97316&height=200&section=header&text=Parwana%20Azmi&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=Data%20Engineering%20and%20Analytics&descAlignY=62&descSize=20&animation=fadeIn" alt="banner" width="100%"/>
 
 <a href="https://github.com/ParwanaAzmi">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+scalable+data+pipelines+%F0%9F%9A%80;Python+%7C+SQL+%7C+PySpark+%7C+Airflow;Turning+raw+data+into+insights+%F0%9F%93%8A" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F97316&center=true&vCenter=true&width=600&lines=Building+scalable+data+pipelines+%F0%9F%9A%80;Python+%7C+SQL+%7C+PySpark+%7C+Airflow;Turning+raw+data+into+insights+%F0%9F%93%8A" alt="typing" />
 </a>
 
 <br/>
 
 <a href="https://linkedin.com/in/parwana-azmi-shaik-589462359"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:parwanaazmishaik@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-<img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Roles-brightgreen?style=for-the-badge" alt="Open to internships and entry-level roles"/>
+<img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Roles-F97316?style=for-the-badge" alt="Open to internships and entry-level roles"/>
 
 </div>
 
@@ -18,12 +18,17 @@
 
 ## 👩‍💻 About me
 
-I'm a final-year **Computer Science (Data Science)** student who enjoys turning raw data into something useful — building reliable ETL pipelines, cleaning messy datasets, and finding the story in the numbers.
+```sql
+SELECT focus, core_stack, availability
+FROM parwana_azmi
+WHERE interest = 'turning messy data into reliable decisions';
+-- 'Data Engineering & Analytics' | 'Python, SQL, PySpark, Airflow' | 'Open to internships & roles'
+```
 
-- 🔭 Building: End-to-end **ETL & cloud data pipelines** with Python, Airflow, PySpark & Docker
-- 🌱 Learning: Cloud data engineering on **AWS & Azure** and modern analytics workflows
-- 💬 Ask me about: Python, SQL, PostgreSQL, MySQL, PySpark & Data Analytics
-- 🔎 Currently open to **Data Engineering** and **Data Analyst** internships or entry-level roles
+★ **Pipeline craft:** Taking messy APIs and raw CSVs and shipping clean, scheduled, query-ready tables with Python, Airflow, PySpark & Docker<br/>
+★ **Cloud sandbox:** Designing lakehouse-style flows across AWS *(S3, Glue, Redshift)* and Azure *(ADLS, Databricks, Synapse)*<br/>
+★ **Data instinct:** Hunting down nulls, duplicates, and the surprising trend hiding inside 50,000+ rows<br/>
+★ **Next chapter:** Looking for **Data Engineering** or **Data Analyst** internships & entry-level roles where pipelines actually matter
 
 ## 🛠️ Tech stack
 
@@ -47,27 +52,27 @@ I'm a final-year **Computer Science (Data Science)** student who enjoys turning 
 
 ## 📜 Certifications
 
-- 🐍 **Programming Essentials in Python** — Cisco Networking Academy
-- ☁️ **AWS Solutions Architecture Job Simulation** — Forage *(Jul 2025)*
-- 🤖 **GenAI Powered Data Analytics Job Simulation** — Tata Group via Forage *(Jul 2025)*
-- 📈 **Data Analytics Job Simulation** — Deloitte via Forage *(Jun 2025)*
+★ **Programming Essentials in Python** — Cisco Networking Academy<br/>
+★ **AWS Solutions Architecture Job Simulation** — Forage *(Jul 2025)*<br/>
+★ **GenAI Powered Data Analytics Job Simulation** — Tata Group via Forage *(Jul 2025)*<br/>
+★ **Data Analytics Job Simulation** — Deloitte via Forage *(Jun 2025)*
 
 ## 📊 GitHub stats
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ParwanaAzmi&bg_color=0d1117&color=36bcf7&line=36bcf7&point=ffffff&area=true&area_color=1f6feb&hide_border=true&radius=12" alt="Activity Graph" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ParwanaAzmi&bg_color=0d1117&color=f97316&line=f97316&point=fed7aa&area=true&area_color=c2410c&hide_border=true&radius=12" alt="Activity Graph" />
 
 <br/><br/>
 
-<img height="180" src="https://github-stats-extended.vercel.app/api?username=ParwanaAzmi&show_icons=true&rank_icon=github&bg_color=0d1117&title_color=36bcf7&icon_color=36bcf7&text_color=c9d1d9&ring_color=36bcf7&border_color=30363d&border_radius=12&include_all_commits=true" alt="GitHub stats" />
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=ParwanaAzmi&show_icons=true&rank_icon=github&bg_color=0d1117&title_color=f97316&icon_color=f97316&text_color=c9d1d9&ring_color=f97316&border_color=30363d&border_radius=12&include_all_commits=true" alt="GitHub stats" />
 &nbsp;&nbsp;
-<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ParwanaAzmi&layout=donut&langs_count=6&bg_color=0d1117&title_color=36bcf7&text_color=c9d1d9&border_color=30363d&border_radius=12" alt="Top languages" />
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ParwanaAzmi&layout=donut&langs_count=6&bg_color=0d1117&title_color=f97316&text_color=c9d1d9&border_color=30363d&border_radius=12" alt="Top languages" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=ParwanaAzmi&background=0d1117&border=30363d&stroke=30363d&ring=36bcf7&fire=36bcf7&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=36bcf7&sideLabels=8b949e&dates=8b949e&border_radius=12" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=ParwanaAzmi&background=0d1117&border=30363d&stroke=30363d&ring=f97316&fire=f97316&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=f97316&sideLabels=8b949e&dates=8b949e&border_radius=12" alt="GitHub streak" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=100&section=footer" alt="footer banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:f97316,45:9a3412,100:0d1117&height=90&section=footer" alt="footer banner" width="100%"/>
